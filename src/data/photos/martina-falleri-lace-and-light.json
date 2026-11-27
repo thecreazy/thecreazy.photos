@@ -1,0 +1,60 @@
+{
+  "photos": {
+    "01.jpg": {
+      "w": 3977,
+      "h": 5966,
+      "portrait": true,
+      "hash": "e11c25268d20",
+      "bw": true,
+      "blurhash": "LPJ*uA00~q~qRjRjIUof4nxu9FD%"
+    },
+    "02.jpg": {
+      "w": 3976,
+      "h": 5964,
+      "portrait": true,
+      "hash": "c96755a1efcf",
+      "bw": true,
+      "blurhash": "LPGbxH00~qt7?bIUM{%MRjWBD%Rj"
+    },
+    "03.jpg": {
+      "w": 3976,
+      "h": 5964,
+      "portrait": true,
+      "hash": "7ef7b94f0cc4",
+      "bw": true,
+      "blurhash": "LOG+UM00~qxu?bM{M{%MM{j[D%WB"
+    },
+    "04.jpg": {
+      "w": 3717,
+      "h": 5576,
+      "portrait": true,
+      "hash": "73a9a6696f0f",
+      "bw": true,
+      "blurhash": "LKIrEL00~q~qt7IURj%M00?bD%9F"
+    },
+    "05.jpg": {
+      "w": 5984,
+      "h": 3989,
+      "portrait": false,
+      "hash": "1933e0bf1185",
+      "bw": true,
+      "blurhash": "LRLN.400%M~q-;D%RjfQ9FofM{IU"
+    },
+    "06.jpg": {
+      "w": 3967,
+      "h": 5950,
+      "portrait": true,
+      "hash": "8d73fc63f863",
+      "bw": true,
+      "blurhash": "LYEyb[00-;of~q9FxuxuWBWBWBt7"
+    },
+    "07.jpg": {
+      "w": 3967,
+      "h": 5950,
+      "portrait": true,
+      "hash": "49dea3019317",
+      "bw": true,
+      "blurhash": "LVEyb[00_3xu~q9Fxut7M{M{IUay"
+    }
+  }
+}
