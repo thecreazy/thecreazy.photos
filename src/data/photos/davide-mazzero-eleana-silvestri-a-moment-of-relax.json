@@ -1,0 +1,28 @@
+{
+  "photos": {
+    "01.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "e88b458c08f0",
+      "bw": true,
+      "blurhash": "L_J[L[ofxut7~qofofofayofRjWB"
+    },
+    "02.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "c502b2498d16",
+      "bw": true,
+      "blurhash": "LHFPQs00?bog_3M{9Ft7~q9FIUof"
+    },
+    "03.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "2bc86389cb27",
+      "bw": true,
+      "blurhash": "LKHLrIM{004n_3D%%ME1~qRj9FRj"
+    }
+  }
+}

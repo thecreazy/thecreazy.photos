@@ -1,0 +1,44 @@
+{
+  "photos": {
+    "01.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "7eded91371f8",
+      "bw": true,
+      "blurhash": "LQKBRF?b~qM{WBRjRjxuxuayM{ay"
+    },
+    "02.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "f97aec77152d",
+      "bw": true,
+      "blurhash": "LPKnh^xu~q?bj[ofayWBxuj[IUay"
+    },
+    "03.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "d131ac074611",
+      "bw": true,
+      "blurhash": "LOKBRFj[~q_3t7ofRjt7%Mt7IUM{"
+    },
+    "04.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "1e48c6fb7a37",
+      "bw": true,
+      "blurhash": "LTK1%f%M~q%MofofofIUofofIUay"
+    },
+    "05.jpg": {
+      "w": 4000,
+      "h": 6000,
+      "portrait": true,
+      "hash": "51a6d40e2ee7",
+      "bw": true,
+      "blurhash": "LLKnh^%M~q?bM{WBayt7ofj[IUt7"
+    }
+  }
+}
